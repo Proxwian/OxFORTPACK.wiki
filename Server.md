@@ -19,3 +19,9 @@ That uuid will be saved on server when you first join server with your player na
 
 ## Ranks
 
+## Parties
+
+## World limits
+
+## Server rules
+
