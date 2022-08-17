@@ -29,9 +29,30 @@ That uuid will be saved on server when you first join server with your player na
 
 ## Claim your territory
 
+You can claim your territory using mod FTB Chunks, which protect selected chunks from being grieved and blocks all inventory interactions in it.
+
+Number of chunks you can protect based on your Rank (see Ranks section below).
+
+To open claiming interface, open Map (key "J" be default) and click to FTB Chunks icon on right middle side of screen. Then select chunks you want to claim with left click. Also you can remove chunk protection with right click button.
+
 ## Ranks
 
+Ranks on server set based on your played time on server, here's a full list of them:
+1) Default - Initial rank, 0 chunk, white nickname color
+2) Traveller - 2 hours playtime, 1 chunk, gray nickname color
+3) Nomad - 1 day playtime, 3 chunks, blue nickname color
+4) Settler - 7 days playtime, 9 chunks, green nickname color
+5) Feudal - 14 days playtime, 25 chunks, yellow nickname color
+6) Lord - 30 days playtime, 49 chunks, purple nickname color
+7) Duke - 90 days playtime, 144 chunks, cyan nickname color
+
 ## Parties
+
+You can create party for your private territory using FTB Teams mod (icon in left upper edge of screen in inventory menu). Here you can rename your party, invite members, change party color, allies mode, join other parties using friendly interface.
+
+## Voice chat
+
+To use voice chat interface, press F4 (by default). Here you can create or join voice room and change voice mod settings (don't forget to enable interface elements, which disabled in pack by default). Also you can use buttons ':' and '"' to mute your own mic/voice chat sound (if enabled in menu).
 
 ## World limits
 
