@@ -1,6 +1,6 @@
 ## Русская версия
-* [Для начала](https://github.com/Proxwian/oxtopackmc/wiki/Server)
-* [Мультиплеер](https://github.com/Proxwian/oxtopackmc/wiki/Server)
+* [Для начала](https://github.com/Proxwian/oxtopackmc/wiki/Начало-игры)
+* [Мультиплеер](https://github.com/Proxwian/oxtopackmc/wiki/Мультиплеер)
 
 
 ## English version
