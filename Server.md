@@ -1,8 +1,8 @@
-# Public test server 0.7.0
+# Public test server
 
 ## Joining
 
-You can join server using OxfortPack-0.7.0 version via button in Multiplayer menu.
+You can join server using OxfortPack-0.8.0 or OxfortPack-0.8.1 version via button in Multiplayer menu.
 Status of the server displaying in main menu at the button "Multiplayer", also you can view number of gamers in Multiplayer menu, if server online.
 
 ## Auth
