@@ -1,5 +1,1 @@
-Welcome to the oxtopackmc wiki!
-
-This page is still in progress...
-
-Use menu for navigation / Используйте меню для навигации ->
+# [Open in Telegra.ph](https://telegra.ph/OxfortPack-x256-09-02)
