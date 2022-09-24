@@ -1,6 +1,7 @@
 # Навигация / Navigation
 
 ## Русская версия
+* [Новичку](https://github.com/Proxwian/oxtopackmc/wiki/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE-%D0%BD%D0%BE%D0%B2%D0%B8%D1%87%D0%BA%D0%B0)
 * [Для начала](https://github.com/Proxwian/oxtopackmc/wiki/Начало-игры)
 * [Мультиплеер](https://github.com/Proxwian/oxtopackmc/wiki/Мультиплеер)
 * [Список модов](https://github.com/Proxwian/oxtopackmc/wiki/Список-модов)
