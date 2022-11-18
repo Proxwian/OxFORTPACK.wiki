@@ -6,6 +6,7 @@
 * [Мультиплеер](https://github.com/Proxwian/oxtopackmc/wiki/Мультиплеер)
 * [Tetra: Введение](https://github.com/Proxwian/oxtopackmc/wiki/Tetra:-Введение)
 * [Болезни](https://github.com/Proxwian/oxtopackmc/wiki/Гайд-по-болезням)
+* [Кислород](https://github.com/Proxwian/oxtopackmc/wiki/Туториал:-Кислород)
 * [Список модификаций](https://github.com/Proxwian/oxtopackmc/wiki/Список-модов)
 
 
