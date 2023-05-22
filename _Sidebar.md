@@ -5,7 +5,7 @@
 * [Выживание](https://github.com/Proxwian/oxtopackmc/wiki/Выживание)
 * [Болезни](https://github.com/Proxwian/oxtopackmc/wiki/Гайд-по-болезням)
 * [Кислород](https://github.com/Proxwian/oxtopackmc/wiki/Туториал:-Кислород)
-* [Список модификаций](https://github.com/Proxwian/oxtopackmc/wiki/Список-модов)
+* [Моды (x256)](https://github.com/Proxwian/oxtopackmc/wiki/Список-модов)
 * [Квесты](https://github.com/Proxwian/OxFORTPACK/wiki/Квестовая-система)
 
 ## Мультиплеер
