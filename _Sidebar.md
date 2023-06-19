@@ -13,6 +13,7 @@
 
 ## Мультиплеер
 
+* [Выбор сервера](https://github.com/Proxwian/OxFORTPACK/wiki/%D0%A0%D0%B0%D0%B7%D0%BB%D0%B8%D1%87%D0%B8%D1%8F-%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80%D0%BE%D0%B2)
 * [Начало](https://github.com/Proxwian/oxtopackmc/wiki/Начало)
 * [Респавн](https://github.com/Proxwian/OxFORTPACK/wiki/%D0%A0%D0%B5%D1%81%D0%BF%D0%B0%D0%B2%D0%BD-(%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80))
 * [Приват территории](https://github.com/Proxwian/OxFORTPACK/wiki/%D0%9F%D1%80%D0%B8%D0%B2%D0%B0%D1%82-%D1%82%D0%B5%D1%80%D1%80%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8)
