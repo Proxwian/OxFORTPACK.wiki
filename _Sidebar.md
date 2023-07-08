@@ -5,6 +5,7 @@
 * [Выживание](https://github.com/Proxwian/oxtopackmc/wiki/Выживание)
 * [Болезни](https://github.com/Proxwian/oxtopackmc/wiki/Гайд-по-болезням)
 * [Кислород](https://github.com/Proxwian/oxtopackmc/wiki/Туториал:-Кислород)
+* [Диета](https://github.com/Proxwian/OxFORTPACK/wiki/Диета)
 * [Моды (основной клиент)](https://github.com/Proxwian/oxtopackmc/wiki/Список-модов)
 * [Моды (сборка XL)](https://github.com/Proxwian/OxFORTPACK/blob/main/MODLIST-XL.md)
 * [Моды (сборка M)](https://github.com/Proxwian/OxFORTPACK/blob/main/MODLIST-M.md)
