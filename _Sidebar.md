@@ -6,9 +6,9 @@
 * [Болезни](https://github.com/Proxwian/oxtopackmc/wiki/Гайд-по-болезням)
 * [Кислород](https://github.com/Proxwian/oxtopackmc/wiki/Туториал:-Кислород)
 * [Моды (основной клиент)](https://github.com/Proxwian/oxtopackmc/wiki/Список-модов)
-* [Моды (сборка XL)](https://github.com/Proxwian/OxFORTPACK/blob/main/MODLISTx512.md)
-* [Моды (сборка M)](https://github.com/Proxwian/OxFORTPACK/blob/main/MODLISTx128.md)
-* [Моды (сборка S)](https://github.com/Proxwian/OxFORTPACK/blob/main/MODLISTx64.md)
+* [Моды (сборка XL)](https://github.com/Proxwian/OxFORTPACK/blob/main/MODLIST-XL.md)
+* [Моды (сборка M)](https://github.com/Proxwian/OxFORTPACK/blob/main/MODLIST-M.md)
+* [Моды (сборка S)](https://github.com/Proxwian/OxFORTPACK/blob/main/MODLIST-S.md)
 * [Квесты](https://github.com/Proxwian/OxFORTPACK/wiki/Квестовая-система)
 
 ## Мультиплеер
